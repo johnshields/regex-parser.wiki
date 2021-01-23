@@ -216,4 +216,8 @@ crtl+c and then press the 'Enter' key to exit prompt
 # Problems encountered
 Besides the typical errors of misspelling and missing :, ), etc. I had one problem that stopped my progress with the project. When the match function was called all the matches would come out as 'False' and 'None'. After attempting to find errors that are not clear and do not cause the code to crash I tracked it down to my indentation in the for loop in the match function. After I fixed the indentation the output displayed both 'False' and 'True'.
 
-## All references can be viewed [here]().
+***
+#### All references can be viewed [here](https://github.com/johnshields/Python-RegEx-Parser/wiki/References).
+***
+
+###### END OF HOME
